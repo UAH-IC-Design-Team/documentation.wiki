@@ -1,0 +1,17 @@
+# Useful Resources
+
+[GitHub - google/skywater-pdk: Open source process design kit for usage with SkyWater Technology Foundry's 130nm node.](https://github.com/google/skywater-pdk)
+
+[GitHub - RTimothyEdwards/open_pdks: PDK installer for open-source EDA tools and toolchains. Distributed with a setup for the Google/SkyWater 130nm process.](https://github.com/RTimothyEdwards/open_pdks)
+
+[Device Details - SkyWater SKY130 PDK 0.0.0-331-gf70d8ca documentation](https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html?highlight=bjt)
+
+[Open_PDKs-1.0 Compile and Install Information Page](http://www.opencircuitdesign.com/open_pdks/install.html)
+
+[Open Circuit Design](http://www.opencircuitdesign.com/)
+
+[Magic VLSI](http://www.opencircuitdesign.com/magic/index.html)
+
+[xschem](http://repo.hu/projects/xschem/xschem_man/xschem_man.html)
+
+[ngspice install instructions](https://github.com/imr/ngspice/blob/master/INSTALL)
