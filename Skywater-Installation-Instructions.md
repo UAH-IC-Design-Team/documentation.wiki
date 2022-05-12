@@ -94,8 +94,8 @@ cd ./open-pdks
         ```bash
         make install
         ```
-        
-        5. Clean installation files. This will remove about 20Gb of data.
+
+	4. Clean installation files. This will remove about 20Gb of data.
         
         ```bash
         make clean
