@@ -95,6 +95,14 @@ cd ./open-pdks
         make install
         ```
         
+        5. Clean installation files. This will remove about 20Gb of data.
+        
+        ```bash
+        make clean
+        ```
+
+
+        
 ## Link the PDK to Magic
 1. Using the default Magic and PDK installation locations, the following command will created the needed symbolic link. If the installation was non-standard (such as specifying a path for `--enable-sky130-pdk=/path/to/pdk` than the linking will need to be modified. 
         
