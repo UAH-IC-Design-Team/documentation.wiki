@@ -199,7 +199,13 @@ cd ./open-pdks
                 
             ```bash
            sudo apt install libreadline-dev
-          ```
+           ```
+
+      -  If needed, install Yacc/Bison
+                
+            ```bash
+           sudo apt install bison
+           ```
                 
 4. Compile. Optionally, use 4 threads to reduce compile time.
         
