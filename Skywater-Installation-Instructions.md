@@ -13,7 +13,7 @@ The following instructions walk through the needed steps to install, link and co
 For more information about Magic, please see [here.](http://www.opencircuitdesign.com/magic/index.html)
  1. Git clone the the repo
        ```
-        git clone git@github.com:RTimothyEdwards/magic.git
+        git clone https://github.com/RTimothyEdwards/magic.git
         cd ./magic
       ```
  3. Check the configuration requirements by running the configure script. It will tell you what dependencies are missing. You can find the needed dependency install instructions [here](http://www.opencircuitdesign.com/magic/index.html).
@@ -38,7 +38,7 @@ For more information about Magic, please see [here.](http://www.opencircuitdesig
 Open-PDK is a PDK management tool used to control pathing and dependencies. It’s mostly a collection of Bash Scripts. For more information on Open-PDK, please see [here](http://opencircuitdesign.com/open_pdks/).
 1. Clone the repo
 ```bash
-git clone git@github.com:RTimothyEdwards/open_pdks.git
+git clone https://github.com/RTimothyEdwards/open_pdks.git
 cd ./open-pdks
 ```
         
@@ -114,7 +114,7 @@ cd ./open-pdks
 1. Clone the repo
         
       ```bash
-      git clone git@github.com:StefanSchippers/xschem.git
+      git clone https://github.com/StefanSchippers/xschem.git
       ```
         
 2. Configure the installation. The configure utility will check for all of the needed dependencies. A list of the needed dependencies can be found [here](http://repo.hu/projects/xschem/xschem_man/install_xschem.html). 
