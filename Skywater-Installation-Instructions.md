@@ -140,7 +140,7 @@ cd ./open-pdks
 1. Clone the repo
         
       ```bash
-      git clone git@github.com:imr/ngspice.git
+      git clone https://github.com/imr/ngspice.git
       cd ngspice
       ```
         
