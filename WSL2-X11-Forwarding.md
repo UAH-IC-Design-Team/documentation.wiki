@@ -45,7 +45,7 @@ sudo /etc/init.d/dbus start &> /dev/null
 ```
 
 
-## Install VcXsrv
+## Install and Configure VcXsrv 
 In Windows, install VcXsrv from [https://sourceforge.net/projects/vcxsrv/](https://sourceforge.net/projects/vcxsrv/). 
 
 Then start XLaunch **NOTE: You must give PUBLIC access to XLaunch through the Windows Firewall!**
@@ -61,5 +61,12 @@ Set the following settings:
 Image source: [https://medium.com/@japheth.yates/the-complete-wsl2-gui-setup-2582828f4577](https://medium.com/@japheth.yates/the-complete-wsl2-gui-setup-2582828f4577)
 
 
+## Usage
+Now you can test the X11 forwarding by running in WSL:
 
+```bash
+xeyes 
+```
+
+You should see the xeyes gui now in Windows.
 
