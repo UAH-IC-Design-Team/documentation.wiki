@@ -174,6 +174,13 @@ cd ./open-pdks
                ```bash
                sudo apt install libtool
                ```
+
+            -  If needed, install X11 (if you get an error asking for Xaw)
+                
+               ```bash
+               sudo apt install libxaw7-dev
+               ```
+ 
                 
 2. Create Release Directory
         
