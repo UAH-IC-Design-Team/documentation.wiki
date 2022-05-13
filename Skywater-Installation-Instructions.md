@@ -12,14 +12,14 @@ The following instructions walk through the needed steps to install, link and co
 ## Install Magic. 
 For more information about Magic, please see [here.](http://www.opencircuitdesign.com/magic/index.html)
  1. Git clone the the repo
-        ```
+       ```
         git clone git@github.com:RTimothyEdwards/magic.git
         cd ./magic
-        ```
+      ```
  3. Check the configuration requirements by running the configure script. It will tell you what dependencies are missing. You can find the needed dependency install instructions [here](http://www.opencircuitdesign.com/magic/index.html).
-        ```bash
-        ./configure
-        ```
+      ```bash
+      ./configure
+      ```
         
     
  4. Compile the source code
