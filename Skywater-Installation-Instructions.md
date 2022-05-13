@@ -151,10 +151,10 @@ cd ./open-pdks
             ./autogen.sh --adms
             ```
             
-            -  If needed, install autogen
+            -  If needed, install automake (installs autoconf and autogen with it)
                 
                 ```bash
-                sudo apt install autogen
+                sudo apt install automake
                 ```
                 
             - If needed, install flex
@@ -165,15 +165,15 @@ cd ./open-pdks
                 
             -  If needed, install adms
                 
-             ```bash
-             sudo apt install adms
-             ```
+               ```bash
+               sudo apt install adms
+               ```
                 
             -  If needed, install libtool
                 
-             ```bash
-             sudo apt install libtool
-             ```
+               ```bash
+               sudo apt install libtool
+               ```
                 
 2. Create Release Directory
         
