@@ -11,7 +11,18 @@ wsl --update
 wsl --restart
 ```
 
-Install 
+Install the needed packages. While not necessary, it can help to install a few tools:
+
+```bash
+sudo apt install build-essential
+sudo apt install net-tools
+```
+
+And install xeyes to test the X11 forwarding
+
+```bash
+sudo apt install x11-apps
+```
 
 ## Set up WSL
 In WSL, place the following configuration in `~/.bashrc`.
@@ -37,7 +48,9 @@ sudo /etc/init.d/dbus start &> /dev/null
 ## Install VcXsrv
 In Windows, install VcXsrv from [https://sourceforge.net/projects/vcxsrv/](https://sourceforge.net/projects/vcxsrv/). 
 
-Then start XLaunch and set the following settings:
+Then start XLaunch **NOTE: You must give PUBLIC access to XLaunch through the Windows Firewall!**
+
+Set the following settings:
 
 ![](https://miro.medium.com/max/1048/1*LqaOhWn1fGZvxhYVOqFIpw.png)
 
