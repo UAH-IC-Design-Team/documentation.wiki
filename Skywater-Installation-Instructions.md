@@ -185,7 +185,7 @@ cd ./open-pdks
 3. Configure Release. This creates the build configuration.
             
       ```bash
-              ../configure --with-x --enable-xspice --disable-debug --enable-cider --with-readline=yes --enable-openmp --enable-adms
+      ../configure --with-x --enable-xspice --disable-debug --enable-cider --with-readline=yes --enable-openmp --enable-adms
       ```
             
       -  If needed, install libreadline-dev
