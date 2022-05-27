@@ -1,6 +1,8 @@
 # Installation Instructions and Resources for the Skywater PDK
 The following document outlines how to install a development enviroment for the Skywater PDK using Magic, xschem, and ngspice on linux. The instructions have been tested for an Ubuntu 21.04 Hirsute derived distribution (Pop!_OS 21.04). 
 
+# Docker Option
+Here is a quick docker option that is super [easy](https://github.com/hpretl/iic-osic-tools).
 
 
 # Install
