@@ -43,7 +43,7 @@ There are three types of transitory branches:
 - **bug** branches are used for correcting issues on features already created. For example, if the OTA in the previous example needed more gain, a bug branch would be created for increasing the gain, the gain increased, and then the branch merged into dev. 
 - **Your Initials** are branches used as the highest level of transitory testing in development or for your own playground. They may come from dev, feature or bug branches, but may *only* be merged into feature or bug branches. It is inadvisable to branch from another developer's personal branches. 
 
-All transitory branches will be maintained until release. That is, when merged into dev, do not delete the branch. 
+All transitory branches will be maintained until release. That is, when merged into dev, do not delete the branch. Upon release, all transitory branches for that release will be cleaned. 
 
 ### Commit
 General guidelines for commit:
