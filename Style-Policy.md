@@ -1,4 +1,19 @@
 # Style Policy
+The following document outlines the style policy for all UAH-IC-Design-Team projects. 
+
+## Verilog
+
+### Whitespace
+Verilog does not have a single whitespace standard, so the Xilinx standard shall be adopted. 
+The Xilinx Verilog standard appears to be four spaces fully expanded per tab. 
+Vim configuration for the Xilinx Verilog white space standard.
+```vim
+setlocal tabstop=4
+setlocal expandtab
+setlocal smarttab
+setlocal shiftwidth=4
+setlocal softtabstop=4
+```
 
 ## Schematics
 
