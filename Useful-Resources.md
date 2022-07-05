@@ -12,6 +12,8 @@
 
 [Open Circuit Design](http://www.opencircuitdesign.com/)
 
+[Decent SPICE Reference](http://bwrcs.eecs.berkeley.edu/Classes/IcBook/SPICE/)
+
 [Magic VLSI](http://www.opencircuitdesign.com/magic/index.html)
 
 [xschem](http://repo.hu/projects/xschem/xschem_man/xschem_man.html)
