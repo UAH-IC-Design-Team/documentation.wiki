@@ -12,6 +12,8 @@
 
 [Open Circuit Design](http://www.opencircuitdesign.com/)
 
+[A different 10bit SAR ADC in Skywater130](https://github.com/chrische-xx/mpw6_
+
 [Decent SPICE Reference](http://bwrcs.eecs.berkeley.edu/Classes/IcBook/SPICE/)
 
 [Magic VLSI](http://www.opencircuitdesign.com/magic/index.html)
