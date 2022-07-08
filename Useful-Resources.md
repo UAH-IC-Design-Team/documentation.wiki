@@ -21,3 +21,5 @@
 [xschem](http://repo.hu/projects/xschem/xschem_man/xschem_man.html)
 
 [ngspice install instructions](https://github.com/imr/ngspice/blob/master/INSTALL)
+
+[An other skywater design for example](https://github.com/westonb/open-pmic)
