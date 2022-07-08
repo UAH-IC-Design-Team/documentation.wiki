@@ -30,4 +30,6 @@
 
 [An old version of the SkyWater docs that includes schematics and descriptions of the Digital Standard Cells for the sky130_fd_sc_hd](https://antmicro-skywater-pdk-docs.readthedocs.io/en/test-submodules-in-rtd/contents/libraries/sky130_fd_sc_hd/README.html)
 
-[Caravel Archetecture](https://caravel-harness.readthedocs.io/en/latest/getting-started.html)
+[Caravel Architecture](https://caravel-harness.readthedocs.io/en/latest/getting-started.html)
+
+[Best Carvel Docs](https://github.com/efabless/caravel/tree/main/docs)
