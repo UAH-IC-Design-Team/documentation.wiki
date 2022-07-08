@@ -1,18 +1,18 @@
-# Useful Resources
+# Examples
+
+[An other skywater design for example](https://github.com/westonb/open-pmic)
+
+[A different 10bit SAR ADC in Skywater130](https://github.com/chrische-xx/mpw6)
+
+# Tools
 
 [GitHub - google/skywater-pdk: Open source process design kit for usage with SkyWater Technology Foundry's 130nm node.](https://github.com/google/skywater-pdk)
 
 [GitHub - RTimothyEdwards/open_pdks: PDK installer for open-source EDA tools and toolchains. Distributed with a setup for the Google/SkyWater 130nm process.](https://github.com/RTimothyEdwards/open_pdks)
 
-[Device Details - SkyWater SKY130 PDK 0.0.0-331-gf70d8ca documentation](https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html?highlight=bjt)
-
-[An old version of the SkyWater docs that includes schematics and descriptions of the Digital Standard Cells for the sky130_fd_sc_hd](https://antmicro-skywater-pdk-docs.readthedocs.io/en/test-submodules-in-rtd/contents/libraries/sky130_fd_sc_hd/README.html)
-
 [Open_PDKs-1.0 Compile and Install Information Page](http://www.opencircuitdesign.com/open_pdks/install.html)
 
 [Open Circuit Design](http://www.opencircuitdesign.com/)
-
-[A different 10bit SAR ADC in Skywater130](https://github.com/chrische-xx/mpw6)
 
 [Decent SPICE Reference](http://bwrcs.eecs.berkeley.edu/Classes/IcBook/SPICE/)
 
@@ -22,4 +22,12 @@
 
 [ngspice install instructions](https://github.com/imr/ngspice/blob/master/INSTALL)
 
-[An other skywater design for example](https://github.com/westonb/open-pmic)
+
+
+# Documentation
+
+[Device Details - SkyWater SKY130 PDK 0.0.0-331-gf70d8ca documentation](https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html?highlight=bjt)
+
+[An old version of the SkyWater docs that includes schematics and descriptions of the Digital Standard Cells for the sky130_fd_sc_hd](https://antmicro-skywater-pdk-docs.readthedocs.io/en/test-submodules-in-rtd/contents/libraries/sky130_fd_sc_hd/README.html)
+
+[Caravel Archetecture](https://caravel-harness.readthedocs.io/en/latest/getting-started.html)
