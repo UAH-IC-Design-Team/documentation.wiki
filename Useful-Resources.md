@@ -35,4 +35,6 @@
 
 [Caravel Architecture](https://caravel-harness.readthedocs.io/en/latest/getting-started.html)
 
+[Caravel User Project Docs](https://github.com/efabless/caravel_user_project/blob/main/docs/source/index.rst)
+
 [Best Carvel Docs](https://github.com/efabless/caravel/tree/main/docs)
