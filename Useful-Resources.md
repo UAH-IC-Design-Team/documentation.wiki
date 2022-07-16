@@ -38,3 +38,5 @@
 [Caravel User Project Docs](https://github.com/efabless/caravel_user_project/blob/main/docs/source/index.rst)
 
 [Best Carvel Docs](https://github.com/efabless/caravel/tree/main/docs)
+
+[Efabless FAQ](https://docs.google.com/document/d/1Y7LuP_0dJ_vmD8G_Twc6qc97fj7aW5pRV5nAjN2oOUk/edit#heading=h.2lh2px72wlq4)
