@@ -1,0 +1,64 @@
+# Magic
+
+# Starting Magic
+Tim Edwards recommends starting magic with the following options.  
+```
+magic -d XR -rcfile $PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc
+```
+These options set magic to use Cairo for graphics and gives magic a startup script rather than a techfile. The script does a lot more than the techfile. It loads device generators and a lot of other things. 
+
+Alternatively you can copy the `sky130A.magicrc` to the working directory and name it `.magicrc` you don't need to run the `-rcfile` option. 
+
+# Basic ideas of Magic
+- Creates mask layers by "painting" and "erasing". 
+- Other tools use objects, but magic uses painting. 
+- It is interpreter based. 
+- Magic generates implant layers by algorithm. 
+- Draw contacts by area, fill 
+  - You don't have to draw contacts. It generates them.
+- Use many composite types. 
+  - So you don't have to draw implant layers. 
+
+# DRC
+## DRC Styles
+```
+drc style drc(full)
+drc style drc(fast)
+drc style drc(routing)
+```
+Fast is the default! So for small analog designs you must switch to Full!
+
+## DRC Batch File
+```
+#!/bin/sh
+magic -dnull -noconsole << EOF > $2
+load $1
+select top cell
+puts [drc listall why]
+quit 
+EOF
+```
+
+## Abstract Views?
+- There's something tricky about this with DRC...
+
+## DRC in open-sourced tools is tricky
+- Use both Magic and KLayout to check DRC!!
+
+# Odd Things
+- Since magic generates some layers, the magic view and the GDS will not be the same. 
+- Further, GDS generation is rather slow...
+- To see mask layers run `cif see xxx` where `xxx` is the mask. Such as `THKOX, PPLUS, etc`. 
+- Density Rules: `cif cover MET3`
+  - Automated density checking script in precheck. 
+  - There is an automated generator script...
+  - You can also use a fill block layer to prevent fill. 
+- Antenna Rules, there's a lot here....
+
+# Laying out Digital Designs by hand in Magic
+- **Untapped Standard Cells:** Standard cells do **NOT** connect power rails to nwell or substrate
+- **Tap Cells:** specific cells exist in each standard cell library to make well and substrate connections
+- **low-density taps:** 15um between taps allowed from 50um inside padframe; otherwise rule is 6um.
+- This will only be flagged with `Full` DRC
+  - DRC will flag as "Latchup Issue"
+
