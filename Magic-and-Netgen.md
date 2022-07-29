@@ -62,3 +62,21 @@ EOF
 - This will only be flagged with `Full` DRC
   - DRC will flag as "Latchup Issue"
 
+# Extract to Spice
+In magic the layout can be extracted to a spice netlist by first **saving** the layout and then running the following commands:
+```
+extract all
+ext2spice lvs
+ext2spice
+```
+
+# Layout Vs. Schematic (LVS) in Netgen
+In netgen the following command may be used to compare the spice netlist from Xschem and the spice netlist from Magic:
+```
+lvs netlist1.spice netlist2.spice
+```
+However, often times an error saying the netlist from Magic has no devices occurs. This is due to no instantiation of the top module being written to the spice netlist. Editing the netlist is one solution, however a cleaner solution is to run:
+```
+lvs netlist1.spice "netlist2.spice top_module"
+```
+This will instantiate `top_module` and compare. 
