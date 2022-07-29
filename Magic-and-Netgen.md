@@ -69,6 +69,15 @@ extract all
 ext2spice lvs
 ext2spice
 ```
+Slightly different magic netlist extraction
+```
+ext2spice hierarchy on
+ext2spice scale off
+ext2spice cthresh infinite 
+extract all
+ext2spice
+save
+```
 
 # Layout Vs. Schematic (LVS) in Netgen
 In netgen the following command may be used to compare the spice netlist from Xschem and the spice netlist from Magic:
