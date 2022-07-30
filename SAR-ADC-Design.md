@@ -4,7 +4,7 @@ The following document details all notes on the design of the SAR ADC.
 # Pin List
 - VDD
   - 1.8V
-- GND
+- VSS
   - Ground
 - Clk
   - ?? MHz clock range....
