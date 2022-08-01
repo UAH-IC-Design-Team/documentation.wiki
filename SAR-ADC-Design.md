@@ -27,6 +27,6 @@ The following document details all notes on the design of the SAR ADC.
 | mprj_io[13] | io_in[13] | Clk | |
 | mprj_io[12] | gpio_analog[6] | V_in_p | |
 | mprj_io[11] | gpio_analog[7] | V_in_n | |
-| mprj_io[10] | io_out[10] | Done | |
-| mprj_io[9] | io_out[9] | D_out0 | |
-| mprj_io[8] | io_out[8] | D_out1 | |
+| mprj_io[10] | io_out[10] | Done | oeb[10] => VSSD1|
+| mprj_io[9] | io_out[9] | D_out0 | oeb[9] => VSSD1 |
+| mprj_io[8] | io_out[8] | D_out1 | oeb[8] => VSSD1 |
