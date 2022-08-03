@@ -1,6 +1,9 @@
 # Chipathon
 [Official Chipathon Link](https://sscs-ose.github.io/)
 
+# Core Documentation
+[Google/Skywater/Efabless FAQ](https://docs.google.com/document/d/1Y7LuP_0dJ_vmD8G_Twc6qc97fj7aW5pRV5nAjN2oOUk/edit#heading=h.fxau9qm9dssi)
+
 # Examples
 
 [An other skywater design for example](https://github.com/westonb/open-pmic)
