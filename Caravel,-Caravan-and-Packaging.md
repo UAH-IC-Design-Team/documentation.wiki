@@ -1,1 +1,10 @@
+# Packaging
 <img width="1068" alt="Screen Shot 2022-08-01 at 11 03 08 AM" src="https://user-images.githubusercontent.com/49569515/182191388-c999c555-57cf-416a-98f2-97cc3f6db8e7.png">
+
+# GPIO and Pinouts
+The pinouts of the Caravan chip are rather confusing, but here is a slack message from Tim Edwards explaining the GPIO:
+>A picture is worth a thousand words. . .  This shows the five signals in question.  gpio_noesd connects directly to the pad and apart from the reverse-biased diodes from pad to power and ground, there is no ESD protection on this line.  gpio_analog is also a direct connection to the pad, but has a resistor for some moderate additional ESD protection.  All the other signals are digital.  io_in, io_out, and io_oeb are the usual 1.8V domain signals for digital bidirectional input/output.  There is an additional io_in_3v3 which is a copy of io_in but in the 3.3V domain.  The pad itself is in the 3.3V domain.  Because all these signals share the pad, if you want to connect analog signals to the pad, then the program on the flash for the SoC should put the GPIO state under management control (which effectively decouples io_in, io_out, and io_oeb from the pad), and then set the GPIO state to turn off the input and output buffers.
+These six signals are available for most of the GPIO pins, although some GPIO pins have functions for the managment SoC that would interfere with SoC functionality if they were connected to an analog signal, so there are about eight of the GPIOs that have only the three 1.8V domain digital signals.  That's why the indexes for gpio_analog and gpio_noesd aren't the same as the others.  But you'll find on the wrapper frame that when all six signals shown in the diagram are available, they are always clustered together and are all connected to the same pin.
+![caravan_io](https://user-images.githubusercontent.com/49569515/182705765-c42fe747-200e-4da8-b353-86e93dfa2d1c.png)
+
+[source](https://open-source-silicon.slack.com/archives/C02096M650E/p1625280326188700?thread_ts=1625254362.176600&cid=C02096M650E)
