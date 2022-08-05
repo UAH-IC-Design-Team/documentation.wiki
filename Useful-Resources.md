@@ -4,6 +4,8 @@
 # Core Documentation
 [Google/Skywater/Efabless FAQ](https://docs.google.com/document/d/1Y7LuP_0dJ_vmD8G_Twc6qc97fj7aW5pRV5nAjN2oOUk/edit#heading=h.fxau9qm9dssi)
 
+[Sky130 Layer and DRC Spreadsheet](https://docs.google.com/spreadsheets/d/1oL6ldkQdLu-4FEQE0lX6BcgbqzYfNnd1XA8vERe0vpE/edit#gid=530166750)
+
 # Examples
 
 [An other skywater design for example](https://github.com/westonb/open-pmic)
