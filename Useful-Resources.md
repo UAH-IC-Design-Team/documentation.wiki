@@ -6,6 +6,8 @@
 
 [Sky130 Layer and DRC Spreadsheet](https://docs.google.com/spreadsheets/d/1oL6ldkQdLu-4FEQE0lX6BcgbqzYfNnd1XA8vERe0vpE/edit#gid=530166750)
 
+[Mehdi's Precheck Tutorial](https://docs.google.com/document/d/1Lhw2pqrtm9ZJmXbdrflb0DODGaacu7CoabqjQpmeUZQ/edit#)
+
 # Examples
 
 [An other skywater design for example](https://github.com/westonb/open-pmic)
