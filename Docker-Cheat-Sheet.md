@@ -60,6 +60,12 @@ docker image pull hpretl/iic-osic-tools:latest
 ## container
 The `container` command consolidates all commands relating to interacting with docker images.
 
+Run a container
+```bash
+docker container run [OPTIONS] IMAGE [COMMAND] [ARG...]
+# Look at docker container run --help for more information
+```
+
 List the containers. 
 ```bash
 # lists all running containers
@@ -68,6 +74,11 @@ docker container ls
 docker container ls -a 
 ```
 
+Prune stopped containers
+Pruning is important because unless the `--rm` flag is set when running a container, the stopped container will stay in storage until it is pruned consuming storage.
+```bash
+docker container prune 
+```
 
 
 ## Old Aliases
