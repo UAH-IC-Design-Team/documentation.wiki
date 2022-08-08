@@ -1,5 +1,3 @@
-# Docker
-
 # Docker Lexicon
 - **image:** An isolated file system that contains everything needed to execute the application minus peripherals such as volumes. 
 - **container:** An instantiation of an image with peripherals.
