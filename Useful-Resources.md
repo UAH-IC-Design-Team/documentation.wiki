@@ -36,6 +36,8 @@
 
 # Documentation
 
+[A nice overview from a user](https://vlsi.jp/Introduction_to_OpenMPW.html)
+
 [Device Details - SkyWater SKY130 PDK 0.0.0-331-gf70d8ca documentation](https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html?highlight=bjt)
 
 [An old version of the SkyWater docs that includes schematics and descriptions of the Digital Standard Cells for the sky130_fd_sc_hd](https://antmicro-skywater-pdk-docs.readthedocs.io/en/test-submodules-in-rtd/contents/libraries/sky130_fd_sc_hd/README.html)
