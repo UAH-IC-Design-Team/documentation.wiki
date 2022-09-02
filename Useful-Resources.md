@@ -53,3 +53,8 @@
 [Magic Cheat Sheet](https://github.com/hpretl/iic-osic/blob/main/magic-cheatsheet/magic_cheatsheet.pdf)
 
 [DRC Rules](https://skywater-pdk.readthedocs.io/en/main/rules/assumptions.html)
+
+# Useful Slack Posts
+[spi2xspice error with dflops](https://open-source-silicon.slack.com/archives/C016UL7AQ73/p1661869406769339)
+
+[sky130 rise and fall times](https://open-source-silicon.slack.com/archives/C016HUV935L/p1661682390233549)
