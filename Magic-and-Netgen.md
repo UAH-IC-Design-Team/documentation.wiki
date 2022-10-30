@@ -99,7 +99,7 @@ extract do coupling
 extract all
 ext2sim labels on
 ext2sim
-ext2spice -d *copiar o texto das instâncias dos transistores - contém Ad/s, Pd/s
+# ext2spice -d *copiar o texto das instâncias dos transistores - contém Ad/s, Pd/s
 extresist simplify on
 extresist tolerance 10
 extresist
