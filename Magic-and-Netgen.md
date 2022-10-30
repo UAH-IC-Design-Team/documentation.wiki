@@ -108,3 +108,18 @@ ext2spice rthresh infinite
 ext2spice extresist on
 ext2spice -y 5 -o <name>_PEX.spice
 ```
+
+# Antenna
+```
+ANTENNA:
+--Magic--
+crashbackups stop
+drc off
+snap internal
+select top cell
+expand
+extract do local
+extract no all
+extract all
+antennacheck
+```
