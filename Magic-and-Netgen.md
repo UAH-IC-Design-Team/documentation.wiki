@@ -89,3 +89,22 @@ However, often times an error saying the netlist from Magic has no devices occur
 lvs netlist1.spice "netlist2.spice top_module"
 ```
 This will instantiate `top_module` and compare. 
+
+# Leonardo's Paracitic Extraction
+```
+select top cell
+extract do resistance
+extract do capacitance
+extract do coupling
+extract all
+ext2sim labels on
+ext2sim
+ext2spice -d *copiar o texto das instâncias dos transistores - contém Ad/s, Pd/s
+extresist simplify on
+extresist tolerance 10
+extresist
+ext2spice cthresh 0
+ext2spice rthresh infinite
+ext2spice extresist on
+ext2spice -y 5 -o <name>_PEX.spice
+```
