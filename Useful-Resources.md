@@ -1,6 +1,9 @@
 # Chipathon
 [Official Chipathon Link](https://sscs-ose.github.io/)
 
+# Future of OSIC
+[Index of Potentially Useful Open Source IP](https://docs.google.com/document/d/10G8b1sWzGrFK1D3bVlRHSX__JLXKm9Deq-qYmblGijE/edit#heading=h.enq1dbdu1bkx)
+
 # Core Documentation
 [Google/Skywater/Efabless FAQ](https://docs.google.com/document/d/1Y7LuP_0dJ_vmD8G_Twc6qc97fj7aW5pRV5nAjN2oOUk/edit#heading=h.fxau9qm9dssi)
 
