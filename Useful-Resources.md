@@ -9,6 +9,8 @@
 
 [Sky130 Layer and DRC Spreadsheet](https://docs.google.com/spreadsheets/d/1oL6ldkQdLu-4FEQE0lX6BcgbqzYfNnd1XA8vERe0vpE/edit#gid=530166750)
 
+[Sky130 Stack Up Spreadsheet](https://docs.google.com/spreadsheets/d/1N9To-xTiA7FLfQ1SNzWKe-wMckFEXVE9WPkPPjYkaxE/edit#gid=1654372372)
+
 [Mehdi's Precheck Tutorial](https://docs.google.com/document/d/1Lhw2pqrtm9ZJmXbdrflb0DODGaacu7CoabqjQpmeUZQ/edit#)
 
 # Examples
