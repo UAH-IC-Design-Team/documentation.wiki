@@ -67,7 +67,7 @@ In magic the layout can be extracted to a spice netlist by first **saving** the 
 ```
 extract all
 ext2spice lvs
-ext2spice
+ext2spice -o <name of outputfile>.spice
 ```
 Slightly different magic netlist extraction
 ```
@@ -75,7 +75,7 @@ ext2spice hierarchy on
 ext2spice scale off
 ext2spice cthresh infinite 
 extract all
-ext2spice
+ext2spice -o <name of outputfile>.spice
 save
 ```
 
